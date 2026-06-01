@@ -1,0 +1,39 @@
+/* Page-level utilities for Kolkata Sweets */
+
+.App { min-height: 100vh; }
+
+/* Hero image treatment */
+.hero-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+    box-shadow: 0 30px 60px -36px hsla(22, 60%, 30%, 0.45);
+}
+
+/* Diamond / lozenge for section eyebrows */
+.eyebrow-dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: hsl(var(--saffron));
+    transform: rotate(45deg);
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Product price chip */
+.price-chip {
+    background: hsl(var(--cream-deep));
+    color: hsl(var(--rose-deep));
+    border: 1px solid hsl(var(--border));
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.01em;
+}
+
+/* Mobile fixed call bar */
+.mobile-call-bar {
+    box-shadow: 0 -10px 30px -10px hsla(22, 60%, 30%, 0.3);
+}

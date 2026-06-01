@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Kolkata Sweets — warm mithai palette */
+        --cream: 42 60% 96%;
+        --cream-deep: 38 55% 92%;
+        --saffron: 28 88% 52%;
+        --saffron-deep: 22 82% 44%;
+        --rose: 348 62% 42%;
+        --rose-deep: 348 72% 32%;
+        --pistachio: 78 32% 52%;
+        --pistachio-deep: 92 30% 32%;
+        --ink: 24 38% 12%;
+        --ink-soft: 24 22% 24%;
+        --paper: 40 50% 98%;
+
+        --background: 40 50% 98%;
+        --foreground: 24 38% 12%;
+        --card: 0 0% 100%;
+        --card-foreground: 24 38% 12%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 24 38% 12%;
+        --primary: 22 82% 44%;
+        --primary-foreground: 40 50% 98%;
+        --secondary: 38 55% 92%;
+        --secondary-foreground: 24 38% 12%;
+        --muted: 38 40% 94%;
+        --muted-foreground: 24 22% 36%;
+        --accent: 348 62% 42%;
+        --accent-foreground: 40 50% 98%;
+        --destructive: 0 70% 45%;
+        --destructive-foreground: 40 50% 98%;
+        --border: 32 30% 86%;
+        --input: 32 30% 86%;
+        --ring: 22 82% 44%;
+        --radius: 0.75rem;
+    }
+}
+
+@layer base {
+    * { @apply border-border; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+        @apply bg-background text-foreground;
+        font-family: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-feature-settings: "ss01", "cv11";
+        -webkit-font-smoothing: antialiased;
+        background-color: hsl(var(--paper));
+    }
+}
+
+.font-display {
+    font-family: "Fraunces", "Playfair Display", Georgia, serif;
+    font-optical-sizing: auto;
+    letter-spacing: -0.01em;
+}
+.font-bangla {
+    font-family: "Tiro Bangla", "Fraunces", serif;
+}
+
+/* Cream paper texture with subtle dot pattern */
+.bg-paper {
+    background-color: hsl(var(--paper));
+    background-image:
+        radial-gradient(hsla(22, 60%, 40%, 0.06) 1px, transparent 1px),
+        radial-gradient(hsla(22, 60%, 40%, 0.03) 1px, transparent 1px);
+    background-size: 22px 22px, 11px 11px;
+    background-position: 0 0, 11px 11px;
+}
+
+.bg-cream { background-color: hsl(var(--cream)); }
+.bg-cream-deep { background-color: hsl(var(--cream-deep)); }
+.text-saffron { color: hsl(var(--saffron)); }
+.text-saffron-deep { color: hsl(var(--saffron-deep)); }
+.bg-saffron { background-color: hsl(var(--saffron)); }
+.bg-saffron-deep { background-color: hsl(var(--saffron-deep)); }
+.text-rose-brand { color: hsl(var(--rose)); }
+.bg-rose-brand { background-color: hsl(var(--rose)); }
+.bg-rose-deep { background-color: hsl(var(--rose-deep)); }
+.text-pistachio { color: hsl(var(--pistachio-deep)); }
+.bg-pistachio { background-color: hsl(var(--pistachio)); }
+.bg-pistachio-deep { background-color: hsl(var(--pistachio-deep)); }
+.text-ink { color: hsl(var(--ink)); }
+.text-ink-soft { color: hsl(var(--ink-soft)); }
+
+/* Decorative leaf / floral divider */
+.divider-mithai {
+    background-image: linear-gradient(to right, transparent, hsl(var(--saffron)) 20%, hsl(var(--rose)) 50%, hsl(var(--saffron)) 80%, transparent);
+    height: 1px;
+}
+
+/* Soft glow under products */
+.product-glow {
+    box-shadow:
+        0 1px 0 hsla(40, 60%, 80%, 0.6) inset,
+        0 20px 40px -24px hsla(22, 60%, 30%, 0.35);
+}
+
+/* Sticky CTA shadow */
+.cta-shadow {
+    box-shadow: 0 14px 30px -12px hsla(22, 82%, 44%, 0.55);
+}
+
+/* Image cover wrappers */
+.img-mask {
+    -webkit-mask-image: radial-gradient(circle at center, black 70%, transparent 100%);
+    mask-image: radial-gradient(circle at center, black 70%, transparent 100%);
+}
+
+/* Hover lift for product cards */
+.lift-card {
+    transition: transform 320ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 320ms ease;
+}
+.lift-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 24px 50px -28px hsla(22, 60%, 30%, 0.45);
+}
+
+/* Marquee / strip */
+@keyframes strip {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+.animate-strip { animation: strip 38s linear infinite; }
+
+/* Subtle entrance */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 700ms ease both; }
+
+/* Mango-leaf scallop border helper */
+.scallop {
+    background-image: radial-gradient(circle at 8px 0, hsl(var(--saffron)) 6px, transparent 7px);
+    background-size: 16px 8px;
+    background-repeat: repeat-x;
+    background-position: bottom;
+}
+
+/* Selection */
+::selection { background: hsl(var(--saffron)); color: hsl(var(--paper)); }
+
+/* Smooth scroll for anchor nav */
+html { scroll-behavior: smooth; }
