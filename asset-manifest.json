@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kolkata-sweets-koramangala-website/static/css/main.9611daed.css",
+    "main.js": "/kolkata-sweets-koramangala-website/static/js/main.32cab329.js",
+    "index.html": "/kolkata-sweets-koramangala-website/index.html",
+    "main.9611daed.css.map": "/kolkata-sweets-koramangala-website/static/css/main.9611daed.css.map",
+    "main.32cab329.js.map": "/kolkata-sweets-koramangala-website/static/js/main.32cab329.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9611daed.css",
+    "static/js/main.32cab329.js"
+  ]
+}
